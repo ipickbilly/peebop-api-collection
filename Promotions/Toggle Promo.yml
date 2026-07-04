@@ -1,0 +1,20 @@
+info:
+  name: Toggle Promo
+  type: http
+  seq: 8
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/promotions/codes/toggle-active/{{codeId}}"
+  auth: inherit
+
+runtime:
+  variables:
+    - name: codeId
+      value: 6a491c560d7eebc7d62c03a0
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

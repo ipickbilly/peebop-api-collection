@@ -1,0 +1,28 @@
+info:
+  name: Create Discount Rule
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/promotions/rules/create"
+  body:
+    type: json
+    data: |-
+      {
+          "name": "Volume discount (10+ items)",
+          "type": "ORDER_FIXED_OFF",
+          "value": 5,
+          "conditions": {
+            "minSubtotalCents": 0
+          },
+          "stackable": false,
+          "priority": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

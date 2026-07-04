@@ -1,0 +1,33 @@
+info:
+  name: Update Discount Rule
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/promotions/rules/update/{{ruleId}}"
+  body:
+    type: json
+    data: |-
+      {
+          "name": "Volume discount (10+ items)",
+          "type": "ORDER_FIXED_OFF",
+          "value": 5,
+          "conditions": {
+            "minSubtotalCents": 0
+          },
+          "stackable": false,
+          "priority": 1
+      }
+  auth: inherit
+
+runtime:
+  variables:
+    - name: ruleId
+      value: 6a4915768c4454d257a47fe6
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

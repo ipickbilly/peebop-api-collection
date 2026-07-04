@@ -1,0 +1,26 @@
+info:
+  name: Create Promo Code
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/promotions/codes/create"
+  body:
+    type: json
+    data: |-
+      {
+        "code": "SAVE5",
+        "ruleId": "6a4915768c4454d257a47fe6",
+        "maxRedemptions": 5,
+        "maxRedemptionsPerUser": 1,
+        "startsAt": "2026-07-04T14:35:41.280Z",
+        "endsAt": "2026-07-04T14:35:41.280Z"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

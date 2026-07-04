@@ -1,12 +1,23 @@
 opencollection: 1.0.0
 
 info:
-  name: Peebob
+  name: Peebop
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
 
 request:
   auth:
     type: bearer
-    token: "{{userToken}}"
+    token: eyJhbGciOiJSUzI1NiIsImtpZCI6IjE2ZDM5Y2FiYTg2MWY1YzYwMmI3YjY0ODk5YjdhYTdhMWYxZmM4NmUiLCJ0eXAiOiJKV1QifQ.eyJyb2xlIjoiMzc3MDRiN2U2NDdmMWZmZTQxYjk4Zjc5ZmJmYjUzNDVkZDc5OTFlNTI2NTk4N2VlZDM4NDAzNmQxMzRmZjg5OSIsImlzcyI6Imh0dHBzOi8vc2VjdXJldG9rZW4uZ29vZ2xlLmNvbS9wZWVib2ItNDM2OTIiLCJhdWQiOiJwZWVib2ItNDM2OTIiLCJhdXRoX3RpbWUiOjE3ODMxNzQ0MjgsInVzZXJfaWQiOiI5NEEzMVpkclJYWWFxRExmZTY3MEpxN3lTMG8yIiwic3ViIjoiOTRBMzFaZHJSWFlhcURMZmU2NzBKcTd5UzBvMiIsImlhdCI6MTc4MzE3NDQyOCwiZXhwIjoxNzgzMTc4MDI4LCJlbWFpbCI6InRhbGlicXdlbGliQGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwiZmlyZWJhc2UiOnsiaWRlbnRpdGllcyI6eyJlbWFpbCI6WyJ0YWxpYnF3ZWxpYkBnbWFpbC5jb20iXX0sInNpZ25faW5fcHJvdmlkZXIiOiJwYXNzd29yZCJ9fQ.Y1OQX7Q53ZW1VzZx8MONx4Phj72qflMMK5BXT7FUQ66wBBgP7ttflGgJvO6tx9y8X1M2LlT-_FZvp61Vt09MNo8TYCrhGMFar8EVXI4V8PO4NrIpRHeQeYxdsKiBxJ3lk__fsV4KqPWGwZ53abxKN4sezwKRftldQU1SRvePTGXzAHn7GWGLPGYZHtJlpG930jnvGItJalskzeSJhzfZx-ZBav7r7llJC0QezDew41aNm1JOFkxTE9nXadDQiWRNfVktbzQTSRWUwlcKiHrlkP_zk6pfwZCR1fNMe_wACfcLd_QCFkNMT2H3xLvVAXFimZ1vjTHfNxLlsaW1dvaM3A
   variables:
     - name: userToken
       value: ""

@@ -1,0 +1,20 @@
+info:
+  name: Toggle Discount
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/promotions/rules/toggle-active/{{ruleId}}"
+  auth: inherit
+
+runtime:
+  variables:
+    - name: ruleId
+      value: 6a4915768c4454d257a47fe6
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

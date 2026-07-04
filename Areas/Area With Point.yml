@@ -1,0 +1,24 @@
+info:
+  name: Area With Point
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/areas/area-with-point"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"lat\": -26.268667,\r
+
+      \    \"lng\": 27.832662\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

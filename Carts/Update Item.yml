@@ -1,0 +1,18 @@
+info:
+  name: Update Item
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/carts/update-item/{{productId}}"
+  body:
+    type: json
+    data: "{\r\n    \"quantity\": 3\r\n}"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

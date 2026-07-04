@@ -1,0 +1,28 @@
+info:
+  name: Update Product
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/products/update/69426af0171426ee433d73a9"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"name\": \"Fresh Carrot\",\r
+
+      \    \"description\": \"Delicious carrots\",\r
+
+      \    \"category\": \"fruit and veggies\",\r
+
+      \    \"price\": 600\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

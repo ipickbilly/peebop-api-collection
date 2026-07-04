@@ -1,0 +1,101 @@
+info:
+  name: Create Customer
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/customers/create"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"email\": \"burner0071995@gmail.com\",\r
+
+      \    \"phone\": \"+27683931467\",\r
+
+      \    \"firstName\": \"Customer1\",\r
+
+      \    \"lastName\": \"Client1\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: New Request
+    request:
+      url: "{{baseUrl}}/api/v1/customers/create"
+      method: POST
+      body:
+        type: json
+        data: "{\r
+
+          \    \"email\": \"burner0071995@gmail.com\",\r
+
+          \    \"phone\": \"+27683931467\",\r
+
+          \    \"firstName\": \"Customer1\",\r
+
+          \    \"lastName\": \"Client1\"\r
+
+          }"
+    response:
+      status: 201
+      statusText: Created
+      headers:
+        - name: X-Powered-By
+          value: Express
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Content-Type
+          value: application/json
+        - name: Content-Length
+          value: "703"
+        - name: ETag
+          value: W/"2bf-HlDpYjBdMjb0CiYMRxh4VOMAy+Q"
+        - name: Date
+          value: Mon, 15 Dec 2025 10:58:38 GMT
+        - name: Connection
+          value: keep-alive
+        - name: Keep-Alive
+          value: timeout=5
+      body:
+        type: json
+        data: |-
+          {
+              "success": true,
+              "message": "Customer created successfully",
+              "data": {
+                  "customerProfile": {
+                      "firebaseUid": "rloIIUJwaXN29VCd0NakYXz6C0j1",
+                      "email": "burner0071995@gmail.com",
+                      "phone": "+27683931467",
+                      "displayName": "Customer1 Client1",
+                      "role": "CUSTOMER",
+                      "emailVerified": false,
+                      "isActive": true,
+                      "_id": "693fe9de435969192ec80c2b",
+                      "createdAt": "2025-12-15T10:58:38.475Z",
+                      "updatedAt": "2025-12-15T10:58:38.475Z",
+                      "__v": 0,
+                      "userId": "693fe9de435969192ec80c29",
+                      "firstName": "Customer1",
+                      "lastName": "Client1"
+                  },
+                  "firebaseAccount": {
+                      "firebaseUid": "rloIIUJwaXN29VCd0NakYXz6C0j1",
+                      "email": "burner0071995@gmail.com",
+                      "phoneNumber": "+27683931467",
+                      "displayName": "Customer1 Client1",
+                      "emailVerified": false,
+                      "password": "J#1$fMpt_DreMNr$"
+                  }
+              },
+              "meta": {}
+          }

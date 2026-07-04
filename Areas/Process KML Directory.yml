@@ -1,0 +1,22 @@
+info:
+  name: Process KML Directory
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/areas/process-kml-directory"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"directoryPath\": \"./area-kmls\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

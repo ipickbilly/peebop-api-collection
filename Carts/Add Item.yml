@@ -1,0 +1,26 @@
+info:
+  name: Add Item
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/carts/add-item"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"productId\": \"696cef7e07a4ad9bc0e51bc6\",\r
+
+      \    \"quantity\": 2\r
+
+      \r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,26 @@
+info:
+  name: Update Role
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/roles/68f53ad449f0cdf6544a2e0f/update"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"name\": \"SUPER_ADMIN\",\r
+
+      \    \"description\": \"Root admin with full access\",\r
+
+      \    \"scopes\": [\"*:*\"]\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

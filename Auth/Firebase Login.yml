@@ -1,0 +1,35 @@
+info:
+  name: Firebase Login
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=AIzaSyDuT2nnGkUngld9dT19478Zne-I6gLdn3k
+  params:
+    - name: key
+      value: AIzaSyDuT2nnGkUngld9dT19478Zne-I6gLdn3k
+      type: query
+  body:
+    type: json
+    data: "{\r
+
+      //   \"email\": \"talibqwelib@gmail.com\",\r
+
+      //   \"password\": \"Testtest2@\",\r
+
+      //   \"returnSecureToken\": true\r
+
+      \    \"email\": \"mkhondwanembongeni@gmail.com\",\r
+
+      \    \"password\": \"Testtest2@\",\r
+
+      \    \"returnSecureToken\": true\r
+
+      }\r\n"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

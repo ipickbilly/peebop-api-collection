@@ -1,0 +1,23 @@
+info:
+  name: Add Product Images
+  type: http
+  seq: 5
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/products/add-images/69426af0171426ee433d73a9"
+  body:
+    type: multipart-form
+    data:
+      - name: images
+        type: file
+        value:
+          - /C:/Users/mbong/projects/peebob/product-images/carrots3.jpg
+          - /C:/Users/mbong/projects/peebob/product-images/carrots4.jpg
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

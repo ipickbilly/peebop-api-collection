@@ -1,0 +1,19 @@
+info:
+  name: View Area
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/areas/view/69ec73c901fcc40fba53cf8c?includeOverview=true"
+  params:
+    - name: includeOverview
+      value: "true"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

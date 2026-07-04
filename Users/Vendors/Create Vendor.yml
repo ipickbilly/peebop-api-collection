@@ -1,0 +1,28 @@
+info:
+  name: Create Vendor
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/vendors/create"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"email\": \"buner0071995@gmail.com\",\r
+
+      \    \"phone\": \"+27683931466\",\r
+
+      \    \"firstName\": \"Vendor\",\r
+
+      \    \"lastName\": \"Cartman\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

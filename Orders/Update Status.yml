@@ -1,0 +1,18 @@
+info:
+  name: Update Status
+  type: http
+  seq: 6
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/orders/update-status/69621836e5058f0608e4f158"
+  body:
+    type: json
+    data: "{\r\n    \"status\": \"PENDING\"\r\n}"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

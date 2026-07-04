@@ -1,0 +1,22 @@
+info:
+  name: Remove Product Image
+  type: http
+  seq: 6
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/products/remove-images/6943cea01ed640e520831198"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"imageUrls\": [\"https://storage.googleapis.com/peebob-43692.firebasestorage.app/products/6943cea01ed640e520831198/4cd7cea4-d1f9-41a3-bea5-b09b3a6c0eec-banana2.jpg\"]\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

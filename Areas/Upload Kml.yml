@@ -1,0 +1,25 @@
+info:
+  name: Upload Kml
+  type: http
+  seq: 11
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/areas/upload-kml"
+  body:
+    type: multipart-form
+    data:
+      - name: name
+        type: text
+        value: Protea North
+      - name: file
+        type: file
+        value:
+          - /C:/Users/mbong/projects/peebob/area-kmls/Protea North.kml
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

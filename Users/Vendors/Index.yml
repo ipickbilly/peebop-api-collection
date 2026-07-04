@@ -1,0 +1,22 @@
+info:
+  name: Index
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/vendors/index?areaId=69ec73c901fcc40fba53cf8c&isActive=true"
+  params:
+    - name: areaId
+      value: 69ec73c901fcc40fba53cf8c
+      type: query
+    - name: isActive
+      value: "true"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

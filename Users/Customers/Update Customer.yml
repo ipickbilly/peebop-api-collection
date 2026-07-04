@@ -1,0 +1,24 @@
+info:
+  name: Update Customer
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/customers/update/693fe9de435969192ec80c29"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"firstName\": \"Peebop\",\r
+
+      \    \"lastName\": \"Customer1\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

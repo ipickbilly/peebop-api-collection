@@ -1,0 +1,15 @@
+info:
+  name: Enable
+  type: http
+  seq: 6
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/roles/68f53ad449f0cdf6544a2e0f/enable"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

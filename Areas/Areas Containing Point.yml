@@ -1,0 +1,22 @@
+info:
+  name: Areas Containing Point
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/areas/areas-with-point?latitude=-26.2714724&longitude=27.832608099999998"
+  params:
+    - name: latitude
+      value: "-26.2714724"
+      type: query
+    - name: longitude
+      value: "27.832608099999998"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

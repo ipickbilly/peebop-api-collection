@@ -1,0 +1,26 @@
+info:
+  name: Update Vendor
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/vendors/update/6910ac4142036e8acbca3752"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"firstName\": \"Vendor1\",\r
+
+      \    \"lastName\": \"Cartman1\",\r
+
+      \    \"businessName\": \"Vendorize\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

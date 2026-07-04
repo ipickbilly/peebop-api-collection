@@ -1,0 +1,27 @@
+info:
+  name: Update Profile
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/users/update-profile"
+  headers:
+    - name: x-app-key
+      value: 62c3da17efcd21bd79f4e3747854ac94fe11cdb20d3ace87a65d7af02a2aabdb
+  body:
+    type: json
+    data: "{\r
+
+      \    \"firstName\": \"Vendor\",\r
+
+      \    \"lastName\": \"Billy\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,38 @@
+info:
+  name: Create Product
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/products/create"
+  body:
+    type: multipart-form
+    data:
+      - name: name
+        type: text
+        value: Carrots
+      - name: description
+        type: text
+        value: Scrumptuous Carrots
+      - name: price
+        type: text
+        value: "500"
+      - name: images
+        type: file
+        value:
+          - /C:/Users/mbong/projects/peebob/product-images/carrots1.jpg
+      - name: images
+        type: file
+        value:
+          - /C:/Users/mbong/projects/peebob/product-images/carrots2.jpg
+      - name: category
+        type: text
+        value: Vegetables
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

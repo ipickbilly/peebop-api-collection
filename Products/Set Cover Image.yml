@@ -1,0 +1,22 @@
+info:
+  name: Set Cover Image
+  type: http
+  seq: 7
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/products/set-cover-image/6943cea01ed640e520831198"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"imageUrl\": \"https://storage.googleapis.com/peebob-43692.firebasestorage.app/products/6943cea01ed640e520831198/1372dd0a-b8c5-4683-ad26-ce474b729df1-banana1.jpg\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

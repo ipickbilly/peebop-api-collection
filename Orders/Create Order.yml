@@ -8,39 +8,13 @@ http:
   url: "{{baseUrl}}/api/v1/orders/create"
   body:
     type: json
-    data: "{\r
-
-      \    \"userId\": \"68e1566e8819e12c02f25114\",\r
-
-      \    \"items\": [\r
-
-      \        {\r
-
-      \            \"productId\": \"69426af0171426ee433d73a9\",\r
-
-      \            \"name\": \"Fresh Carrot\",\r
-
-      \            \"price\": 6,\r
-
-      \            \"quantity\": 1\r
-
-      \        },\r
-
-      \        {\r
-
-      \            \"productId\": \"6943cea01ed640e520831198\",\r
-
-      \            \"name\": \"Bananas\",\r
-
-      \            \"price\": 6,\r
-
-      \            \"quantity\": 1\r
-
-      \        }\r
-
-      \    ]\r
-
-      }"
+    data: |-
+      {
+          "deliveryLocation": {
+            "lat": -26.268618,
+            "lng": 27.832654
+          }
+      }
   auth: inherit
 
 settings:

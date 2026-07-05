@@ -8,29 +8,15 @@ http:
   url: "{{baseUrl}}/api/v1/orders/summary"
   body:
     type: json
-    data: "{\r
-
-      \    \"items\": [\r
-
-      \        {\r
-
-      \            \"productId\": \"696c88e159748c02008aa36b\",\r
-
-      \            \"quantity\": 2\r
-
-      \        },\r
-
-      \        {\r
-
-      \            \"productId\": \"696c88e159748c02008aa36c\",\r
-
-      \            \"quantity\": 3\r
-
-      \        }\r
-
-      \    ]\r
-
-      }"
+    data: |-
+      {
+          "items": [
+              {
+                  "productId": "696cef7e07a4ad9bc0e51bc6",
+                  "quantity": 2
+              }
+          ]
+      }
   auth: inherit
 
 settings:

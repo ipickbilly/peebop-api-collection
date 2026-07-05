@@ -5,8 +5,13 @@ info:
 
 http:
   method: GET
-  url: "{{baseUrl}}/api/v1/orders/user/68e1566e8819e12c02f25114"
+  url: "{{baseUrl}}/api/v1/orders/user/{{userId}}"
   auth: inherit
+
+runtime:
+  variables:
+    - name: userId
+      value: 68e1566e8819e12c02f25114
 
 settings:
   encodeUrl: true

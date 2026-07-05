@@ -11,7 +11,7 @@ http:
 runtime:
   variables:
     - name: ruleId
-      value: 6a4915768c4454d257a47fe6
+      value: 6a493e3d223249cd4ddb0167
 
 settings:
   encodeUrl: true

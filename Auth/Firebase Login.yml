@@ -12,21 +12,22 @@ http:
       type: query
   body:
     type: json
-    data: "{\r
-
-      //   \"email\": \"talibqwelib@gmail.com\",\r
-
-      //   \"password\": \"Testtest2@\",\r
-
-      //   \"returnSecureToken\": true\r
-
-      \    \"email\": \"mkhondwanembongeni@gmail.com\",\r
-
-      \    \"password\": \"Testtest2@\",\r
-
-      \    \"returnSecureToken\": true\r
-
-      }\r\n"
+    data: |
+      {
+      //   "email": "talibqwelib@gmail.com", //admin
+      //   "password": "Testtest2@",
+      //   "returnSecureToken": true
+      //     "email": "mkhondwanembongeni@gmail.com",
+      //     "password": "Testtest2@",
+      //     "returnSecureToken": true
+      //   "email": "burner0071995@gmail.com",
+      //   "password": "Testtest2@",
+      //   "returnSecureToken": true.
+          "email": "mbongnito@gmail.com",
+          "password": "Testtest2@",
+          "returnSecureToken": true
+        
+      }
 
 settings:
   encodeUrl: true

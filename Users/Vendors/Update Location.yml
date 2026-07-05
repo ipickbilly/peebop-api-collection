@@ -1,0 +1,30 @@
+info:
+  name: Update Location
+  type: http
+  seq: 6
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/vendors/update-location/{{vendorId}}"
+  body:
+    type: json
+    data: |-
+      {
+        "currentAreaId": "69ec73c901fcc40fba53cf8c",
+        "currentLocation": {
+          "lat": -26.268623,
+          "lng": 27.832666
+        }
+      }
+  auth: inherit
+
+runtime:
+  variables:
+    - name: vendorId
+      value: 69b072bacf52b69eafcaa2c1
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

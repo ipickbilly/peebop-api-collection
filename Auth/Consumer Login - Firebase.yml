@@ -1,0 +1,31 @@
+info:
+  name: Consumer Login - Firebase
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key={{googleApiKey}}
+  params:
+    - name: key
+      value: "{{googleApiKey}}"
+      type: query
+  body:
+    type: json
+    data: |
+      {
+          "email": "mbongnito@gmail.com",
+          "password": "Testtest2@",
+          "returnSecureToken": true
+      }
+
+runtime:
+  variables:
+    - name: googleApiKey
+      value: AIzaSyDuT2nnGkUngld9dT19478Zne-I6gLdn3k
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

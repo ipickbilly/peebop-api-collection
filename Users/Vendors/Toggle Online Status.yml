@@ -1,0 +1,20 @@
+info:
+  name: Toggle Online Status
+  type: http
+  seq: 5
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/vendors/toggle-online/{{vendorId}}"
+  auth: inherit
+
+runtime:
+  variables:
+    - name: vendorId
+      value: 69b072bacf52b69eafcaa2c1
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

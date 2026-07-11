@@ -11,6 +11,11 @@ http:
     data: "{\r\n    \"quantity\": 3\r\n}"
   auth: inherit
 
+runtime:
+  variables:
+    - name: productId
+      value: 696cef7e07a4ad9bc0e51bc6
+
 settings:
   encodeUrl: true
   timeout: 0

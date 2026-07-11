@@ -6,6 +6,9 @@ info:
 http:
   method: POST
   url: "{{baseUrl}}/api/v1/orders/create"
+  headers:
+    - name: Idempotency-Key
+      value: tc002-manual-<timestamp>
   body:
     type: json
     data: |-
@@ -13,7 +16,8 @@ http:
           "deliveryLocation": {
             "lat": -26.268618,
             "lng": 27.832654
-          }
+          },
+          "currency": "ZAR"
       }
   auth: inherit
 

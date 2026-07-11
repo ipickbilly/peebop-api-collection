@@ -1,11 +1,11 @@
 info:
-  name: Toggle Active Status
+  name: Complete Order
   type: http
-  seq: 5
+  seq: 12
 
 http:
   method: PATCH
-  url: "{{baseUrl}}/api/v1/vendors/toggle-active/6910ac4142036e8acbca3752"
+  url: "{{baseUrl}}/api/v1/orders/complete/{{orderId}}"
   auth: inherit
 
 settings:

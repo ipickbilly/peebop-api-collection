@@ -1,0 +1,20 @@
+info:
+  name: Toggle Account
+  type: http
+  seq: 7
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/vendors/toggle-account/{{vendorId}}"
+  auth: inherit
+
+runtime:
+  variables:
+    - name: vendorId
+      value: 69b072bacf52b69eafcaa2c1
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

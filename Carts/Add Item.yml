@@ -8,15 +8,12 @@ http:
   url: "{{baseUrl}}/api/v1/carts/add-item"
   body:
     type: json
-    data: "{\r
+    data: |-
+      {
+          "productId": "696cef7e07a4ad9bc0e51bc5",
+          "quantity": 3
 
-      \    \"productId\": \"696cef7e07a4ad9bc0e51bc6\",\r
-
-      \    \"quantity\": 2\r
-
-      \r
-
-      }"
+      }
   auth: inherit
 
 settings:

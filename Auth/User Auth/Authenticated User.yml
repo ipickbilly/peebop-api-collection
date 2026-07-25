@@ -6,6 +6,9 @@ info:
 http:
   method: GET
   url: "{{baseUrl}}/api/v1/auth/me"
+  headers:
+    - name: x-app-key
+      value: ""
   auth: inherit
 
 settings:

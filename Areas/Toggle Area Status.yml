@@ -5,7 +5,7 @@ info:
 
 http:
   method: PATCH
-  url: "{{baseUrl}}/api/v1/areas/toggle-status/69ec73c901fcc40fba53cf8c"
+  url: "{{baseUrl}}/api/v1/areas/toggle-active/{{areaId}}"
   auth: inherit
 
 settings:

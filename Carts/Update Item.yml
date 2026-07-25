@@ -8,7 +8,10 @@ http:
   url: "{{baseUrl}}/api/v1/carts/update-item/{{productId}}"
   body:
     type: json
-    data: "{\r\n    \"quantity\": 3\r\n}"
+    data: |-
+      {
+          "quantity": 1
+      }
   auth: inherit
 
 runtime:

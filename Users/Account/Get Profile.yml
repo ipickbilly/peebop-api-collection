@@ -5,11 +5,16 @@ info:
 
 http:
   method: GET
-  url: "{{baseUrl}}/api/v1/users/profile/690fa8661402ffd95c7efa41"
+  url: "{{baseUrl}}/api/v1/users/profile/{{userId}}"
   headers:
     - name: x-app-key
       value: ""
   auth: inherit
+
+runtime:
+  variables:
+    - name: userId
+      value: 6910ac4142036e8acbca3752
 
 settings:
   encodeUrl: true

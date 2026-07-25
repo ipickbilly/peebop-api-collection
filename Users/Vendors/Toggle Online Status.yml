@@ -11,7 +11,7 @@ http:
 runtime:
   variables:
     - name: vendorId
-      value: 69b072bacf52b69eafcaa2c1
+      value: 6910ac4142036e8acbca3752
 
 settings:
   encodeUrl: true
